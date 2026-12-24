@@ -2,7 +2,7 @@
 
 Project Manager and Scrum Master focused on turning ambiguous problems into scoped plans, clear requirements, and delivered milestones.
 
-This profile highlights how I structure, coordinate, and document work across academic, hackathon, internship, and community projects. I am not a software engineer—where repositories include working code, it reflects team contributions and prototypes built with assisted tooling. My focus is problem framing, scope control, stakeholder alignment, requirements, and delivery follow-through.
+This profile highlights how I structure, coordinate, and document work across academic, hackathon, internship, and community projects. My focus is on the management and delivery side—problem framing, scope control, stakeholder alignment, requirements, and follow-through—rather than software engineering.
 
 ## Selected Projects
 
