@@ -30,3 +30,8 @@ This profile highlights how I structure, coordinate, and document work across ac
 
 - Repository history is kept intact without backdating or synthetic commits.
 - Earlier experiments, raw lab coursework, and duplicate snapshots are archived or private to keep this profile easy to review.
+
+## Contact
+
+- Email: [dhruvsakhare2006@gmail.com](mailto:dhruvsakhare2006@gmail.com)
+- LinkedIn: [linkedin.com/in/dhruv-sakhare](https://www.linkedin.com/in/dhruv-sakhare)
