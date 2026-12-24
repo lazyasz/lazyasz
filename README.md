@@ -27,10 +27,6 @@ This profile highlights how I structure, coordinate, and document work across ac
 - **Team coordination:** Defining handoff contracts, ownership matrices, and milestone checklists so independent tracks integrate cleanly.
 - **Agile delivery:** Running Scrum ceremonies, keeping backlogs prioritized, surfacing blockers early, and documenting retrospectives honestly.
 
-## Notes on This Profile
-
-- Repository history is kept intact without backdating or synthetic commits.
-- Earlier experiments, raw lab coursework, and duplicate snapshots are archived or private to keep this profile easy to review.
 
 ## Contact
 
